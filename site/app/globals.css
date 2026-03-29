@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-family-display: var(--font-caveat), "Segoe Print", cursive;
+  --font-family-body: var(--font-outfit), system-ui, sans-serif;
+  --font-family-code: var(--font-mono), "Courier New", monospace;
+  --color-accent: #e0dfff;
+  --color-accent-mid: #8886e5;
+  --color-accent-deep: #6360dc;
+}
+
+body {
+  font-family: var(--font-family-body);
+  background: #ffffff;
+  color: #171717;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:selection {
+  background: rgba(224, 223, 255, 0.5);
+  color: #171717;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-scale {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes cursor-you {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(14px, -10px);
+  }
+  40% {
+    transform: translate(28px, 6px);
+  }
+  60% {
+    transform: translate(10px, 16px);
+  }
+  80% {
+    transform: translate(-6px, 4px);
+  }
+}
+
+@keyframes cursor-claude {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-20px, 8px);
+  }
+  50% {
+    transform: translate(12px, -12px);
+  }
+  75% {
+    transform: translate(-8px, -6px);
+  }
+}
+
+@keyframes draw-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}

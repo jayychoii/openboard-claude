@@ -42,3 +42,11 @@ next-env.d.ts
 
 # Claude
 .claude/
+
+# OpenBoard
+.openboard/
+
+# Site
+site/node_modules
+site/.next
+site/next-env.d.ts
