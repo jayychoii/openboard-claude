@@ -549,7 +549,7 @@ export default function Page() {
                     <span className="text-emerald-600">✓</span>
                     <span className="text-zinc-800">
                       {" "}
-                      Added openboard to CLAUDE.md
+                      Registered hooks in .claude/settings.local.json
                     </span>
                     {"\n"}
                     <span className="text-emerald-600">✓</span>

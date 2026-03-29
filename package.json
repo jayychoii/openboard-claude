@@ -1,6 +1,6 @@
 {
   "name": "openboard-claude",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "bin": {
     "openboard": "./bin/openboard.js"
@@ -9,6 +9,13 @@
     "bin",
     "templates",
     ".next/standalone"
+  ],
+  "keywords": [
+    "excalidraw",
+    "whiteboard",
+    "claude",
+    "claude-code",
+    "plugin"
   ],
   "scripts": {
     "dev": "next dev",
